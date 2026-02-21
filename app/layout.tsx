@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio-gules-eta-9jbd07t9q.vercel.app"),
   title: {
     default: "Bahodir Sadullayev",
     template: "%s | AI Systems Engineer",
@@ -23,7 +24,12 @@ export const metadata: Metadata = {
     title: "Bahodir Sadullayev — AI Systems Engineer",
     description:
       "AI Systems Engineer building intelligent systems with backend architecture and scalable data infrastructure.",
+    url: "https://portfolio-gules-eta-9jbd07t9q.vercel.app",
+    siteName: "Bahodir Sadullayev",
     type: "website",
+  },
+  alternates: {
+    canonical: "https://portfolio-gules-eta-9jbd07t9q.vercel.app",
   },
 };
 
