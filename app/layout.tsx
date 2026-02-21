@@ -13,23 +13,24 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://portfolio-gules-eta-9jbd07t9q.vercel.app"),
+  metadataBase: new URL("https://bahodir-sadullayev-ai-developer.vercel.app"),
   title: {
     default: "Bahodir Sadullayev",
-    template: "%s | AI Systems Engineer",
+    template: "%s | AI Developer",
   },
   description:
-    "AI Systems Engineer building intelligent systems with backend architecture and scalable data infrastructure.",
+    "AI Developer building intelligent systems with backend architecture and scalable data infrastructure.",
   openGraph: {
-    title: "Bahodir Sadullayev — AI Systems Engineer",
+    title: "Bahodir Sadullayev — AI Developer",
     description:
-      "AI Systems Engineer building intelligent systems with backend architecture and scalable data infrastructure.",
-    url: "https://portfolio-gules-eta-9jbd07t9q.vercel.app",
+      "AI Developer building intelligent systems with backend architecture and scalable data infrastructure.",
+    url: "https://bahodir-sadullayev-ai-developer.vercel.app",
     siteName: "Bahodir Sadullayev",
     type: "website",
   },
   alternates: {
-    canonical: "https://portfolio-gules-eta-9jbd07t9q.vercel.app",
+    canonical:
+      "https://bahodir-sadullayev-ai-developer.vercel.app",
   },
 };
 
